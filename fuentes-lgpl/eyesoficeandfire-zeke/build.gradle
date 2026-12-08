@@ -1,0 +1,13 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+version = mod_version
+base { archivesName = rootProject.name }
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+neoForge { version = project.neo_version }
+dependencies {
+    // Copia en libs/ los jars de iceandfire 2.1.13-beta.14 y Rampart 1.1.0 (no se incluyen aquí).
+    compileOnly fileTree(dir: 'libs', include: '*.jar')
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

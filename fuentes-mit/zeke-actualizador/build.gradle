@@ -1,0 +1,20 @@
+// ZEKE Actualizador: actualiza mods (cliente y servidor) y datapacks (servidor) desde GitHub.
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+version = mod_version
+base { archivesName = rootProject.name }
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+neoForge { version = project.neo_version }
+dependencies {
+    // Jars de otros mods contra los que se compila (no se empaquetan).
+    compileOnly fileTree(dir: 'libs', include: '*.jar')
+}
+processResources {
+    inputs.property 'mod_version', mod_version
+    inputs.property 'manifiesto_url', manifiesto_url
+    filesMatching('zekeactualizador.properties') { expand manifiesto_url: manifiesto_url }
+    filesMatching('META-INF/neoforge.mods.toml') { expand mod_version: mod_version }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+[[mods]]
+modId="zekeactualizador"
+version="${mod_version}"
+displayName="ZEKE: Actualizador"
+authors="ZEKE"
+description="Avisa en el menú cuando hay versión nueva del pack y descarga solo lo que cambia. En el servidor actualiza también los datapacks (/zekepack)."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.zekeactualizador]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,20 @@
+{
+  "eyes_upstream": "https://github.com/lucianowayand/eyes-of-ice-and-fire",
+  "eyes_commit": "f8c408976a0da60f322e1f318763cd6649a86dc6",
+  "ice_port_upstream": "https://github.com/Vladeezyy/IceAndFire",
+  "ice_port_commit": "93f312ad2e2fa4263988e0c2d42b9b581f79b430",
+  "minecraft": "26.3",
+  "neoforge": "26.3.0.110",
+  "java": "25",
+  "dependencies": [
+    {
+      "file": "iceandfire-neoforge-2.1.13-beta.14-26.3.jar",
+      "sha256": "FAF6E82A6E4C94C0B94D8A6ABEECBEDBEFE8A421F09D0E1469A172676819D8C8"
+    },
+    {
+      "file": "Rampart-neoforge-1.1.0-26.3.jar",
+      "sha256": "26AAF3593B09A8CBCB1762EC219398A5A39EE4F5EE6DF9689C12B6747D794EEF"
+    }
+  ],
+  "addon_version": "1.1.0-zeke-26.3.2"
+}

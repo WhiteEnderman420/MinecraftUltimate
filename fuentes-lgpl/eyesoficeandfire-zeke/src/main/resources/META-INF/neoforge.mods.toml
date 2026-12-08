@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[12,)"
+license="LGPL-3.0-only"
+[[mods]]
+modId="eyesoficeandfire"
+version="1.1.0-zeke-26.3.2"
+displayName="Eyes of Ice and Fire (ZEKE NeoForge Port)"
+authors="LucianoWayand; inspiration MKuckert; NeoForge adaptation ZEKE"
+description='''Three eyes that locate nearby loaded wild Ice and Fire dragons. Unofficial NeoForge 26.3 adaptation.'''
+[[dependencies.eyesoficeandfire]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+side="BOTH"
+[[dependencies.eyesoficeandfire]]
+modId="neoforge"
+type="required"
+versionRange="[26.3.0.110,)"
+side="BOTH"
+[[dependencies.eyesoficeandfire]]
+modId="iceandfire"
+type="required"
+versionRange="[2.1.13-beta.14,2.1.14)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.eyesoficeandfire]]
+modId="rampart"
+type="required"
+versionRange="[1.1.0,)"
+side="BOTH"
+

@@ -1,0 +1,15 @@
+{
+  "result": {
+    "id": "eyesoficeandfire:eye_of_lightning_dragon",
+    "count": 1
+  },
+  "key": {
+    "B": "iceandfire:lightning_dragon_blood",
+    "A": "minecraft:ender_pearl"
+  },
+  "category": "misc",
+  "pattern": [
+    "AB"
+  ],
+  "type": "minecraft:crafting_shaped"
+}
